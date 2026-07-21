@@ -1,2 +1,2 @@
 # hello-world2
-good project
+Good project.
